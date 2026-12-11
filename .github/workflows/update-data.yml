@@ -51,7 +51,7 @@ jobs:
             [ripencc]=https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest
           )
           for rir in "${!URLS[@]}"; do
-            curl -sSfL --retry 3 --retry-delay 5 -o "data/delegated-${rir}-extended-latest" "${URLS[$rir]}"
+            curl -sSfL --retry 3 --retry-delay 5 --retry-all-errors -o "data/delegated-${rir}-extended-latest" "${URLS[$rir]}"
           done
 
       - name: Regenerate binary tables
