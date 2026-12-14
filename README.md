@@ -29,7 +29,7 @@ Fast, offline IPv4/IPv6 to ISO 3166-1 alpha-2 country code lookup. One Rust core
 
 ## Install
 
-### Python (3.10 or newer)
+### Python (3.11 or newer)
 
 ```bash
 pip install iptocc

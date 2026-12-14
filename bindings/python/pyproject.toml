@@ -5,17 +5,17 @@ build-backend = "maturin"
 [project]
 name = "iptocc"
 description = "Fast, offline IP-to-country lookup. Python bindings over the Rust iptocc crate."
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT OR Apache-2.0"
 license-files = ["LICENSE-MIT", "LICENSE-APACHE"]
 authors = [{ name = "Ronie Martinez", email = "ronmarti18@gmail.com" }]
 keywords = ["geoip", "country", "ip", "ipv4", "ipv6", "rust"]
 classifiers = [
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Rust",
     "Topic :: Internet",
@@ -37,7 +37,7 @@ features = ["pyo3/extension-module"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["B", "C4", "E", "F", "I", "N", "RUF", "SIM", "UP", "W"]

@@ -21,7 +21,7 @@ Python bindings for the [`iptocc`](https://crates.io/crates/iptocc) Rust crate. 
 
 ## Install
 
-Requires Python 3.10 or newer.
+Requires Python 3.11 or newer.
 
 ```bash
 pip install iptocc
