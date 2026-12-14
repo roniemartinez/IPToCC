@@ -81,3 +81,6 @@ bindings/wasm/package-lock.json
 
 # Taskfile
 .task/
+
+# macOS
+.DS_Store
