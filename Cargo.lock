@@ -346,7 +346,7 @@ dependencies = [
 
 [[package]]
 name = "iptocc-py"
-version = "3.3.198"
+version = "3.4.0"
 dependencies = [
  "iptocc",
  "pyo3",
