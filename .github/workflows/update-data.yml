@@ -50,8 +50,13 @@ jobs:
             [lacnic]=https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest
             [ripencc]=https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest
           )
+          declare -A MIRRORS=(
+            [afrinic]=https://ftp.ripe.net/pub/stats/afrinic/delegated-afrinic-extended-latest
+          )
+          fetch() { curl -sSfL --retry 3 --retry-delay 5 --retry-all-errors -o "$1" "$2"; }
           for rir in "${!URLS[@]}"; do
-            curl -sSfL --retry 3 --retry-delay 5 --retry-all-errors -o "data/delegated-${rir}-extended-latest" "${URLS[$rir]}"
+            out="data/delegated-${rir}-extended-latest"
+            fetch "$out" "${URLS[$rir]}" || fetch "$out" "${MIRRORS[$rir]:?no mirror for $rir}"
           done
 
       - name: Regenerate binary tables
