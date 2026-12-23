@@ -1,7 +1,7 @@
-2|afrinic|20261221|20103|00000000|20261221|00000
+2|afrinic|20261222|20114|00000000|20261222|00000
 afrinic|*|asn|*|4350|summary
-afrinic|*|ipv4|*|6159|summary
-afrinic|*|ipv6|*|9594|summary
+afrinic|*|ipv4|*|6160|summary
+afrinic|*|ipv6|*|9604|summary
 afrinic|ZA|asn|1228|1|19910301|allocated|F36B9F4B
 afrinic|ZA|asn|1229|1|19910301|allocated|F36B9F4B
 afrinic|ZA|asn|1230|1|19910301|allocated|F36B9F4B
@@ -3468,7 +3468,7 @@ afrinic|ZA|asn|329864|1|20261216|allocated|F36D1399
 afrinic|NG|asn|329865|1|20261216|allocated|F36B8BB7
 afrinic|ZA|asn|329866|1|20261217|allocated|F3678C44
 afrinic|KE|asn|329867|1|20261217|allocated|F361BA0F
-afrinic|ZZ|asn|329868|1||available|
+afrinic|ZA|asn|329868|1|20261221|allocated|F3666E11
 afrinic|ZZ|asn|329869|1||available|
 afrinic|ZZ|asn|329870|1||available|
 afrinic|ZZ|asn|329871|1||available|
@@ -5472,6 +5472,7 @@ afrinic|KE|ipv4|102.200.14.0|256|20261019|allocated|F36B0ABA
 afrinic|ZM|ipv4|102.200.16.0|1024|20261023|allocated|F369D7FA
 afrinic|ZA|ipv4|102.200.20.0|1024|20261020|allocated|F3696440
 afrinic|ZA|ipv4|102.200.24.0|1024|20261216|allocated|F3622A10
+afrinic|ZA|ipv4|102.200.84.0|1024|20261221|allocated|F3666E11
 afrinic|GH|ipv4|102.200.88.0|1024|20261217|allocated|F36FEB12
 afrinic|KE|ipv4|102.200.92.0|1024|20261217|allocated|F361BA0F
 afrinic|ZA|ipv4|102.200.96.0|1024|20261217|allocated|F3678C44
@@ -10502,7 +10503,7 @@ afrinic|ZZ|ipv4|102.200.13.0|256||available|
 afrinic|ZZ|ipv4|102.200.28.0|1024||available|
 afrinic|ZZ|ipv4|102.200.32.0|8192||available|
 afrinic|ZZ|ipv4|102.200.64.0|4096||available|
-afrinic|ZZ|ipv4|102.200.80.0|2048||available|
+afrinic|ZZ|ipv4|102.200.80.0|1024||available|
 afrinic|ZZ|ipv4|102.200.212.0|1024||available|
 afrinic|ZZ|ipv4|102.203.20.0|1024||available|
 afrinic|ZZ|ipv4|102.203.24.0|2048||available|
@@ -14497,7 +14498,12 @@ afrinic|ZZ|ipv6|2c0f:2082::|31||available|
 afrinic|ZZ|ipv6|2c0f:2084::|30||available|
 afrinic|ZZ|ipv6|2c0f:2088::|29||available|
 afrinic|ZZ|ipv6|2c0f:2090::|28||available|
-afrinic|ZZ|ipv6|2c0f:20a0::|27||available|
+afrinic|AO|ipv6|2c0f:20a0::|32|20261221|allocated|F366EB39
+afrinic|ZZ|ipv6|2c0f:20a1::|32||available|
+afrinic|ZZ|ipv6|2c0f:20a2::|31||available|
+afrinic|ZZ|ipv6|2c0f:20a4::|30||available|
+afrinic|ZZ|ipv6|2c0f:20a8::|29||available|
+afrinic|ZZ|ipv6|2c0f:20b0::|28||available|
 afrinic|ZA|ipv6|2c0f:20c0::|32|20250627|allocated|F36C26F4
 afrinic|ZZ|ipv6|2c0f:20c1::|32||available|
 afrinic|ZZ|ipv6|2c0f:20c2::|31||available|
@@ -16606,7 +16612,12 @@ afrinic|ZZ|ipv6|2c0f:6082::|31||available|
 afrinic|ZZ|ipv6|2c0f:6084::|30||available|
 afrinic|ZZ|ipv6|2c0f:6088::|29||available|
 afrinic|ZZ|ipv6|2c0f:6090::|28||available|
-afrinic|ZZ|ipv6|2c0f:60a0::|27||available|
+afrinic|ZA|ipv6|2c0f:60a0::|32|20261221|allocated|F3666E11
+afrinic|ZZ|ipv6|2c0f:60a1::|32||available|
+afrinic|ZZ|ipv6|2c0f:60a2::|31||available|
+afrinic|ZZ|ipv6|2c0f:60a4::|30||available|
+afrinic|ZZ|ipv6|2c0f:60a8::|29||available|
+afrinic|ZZ|ipv6|2c0f:60b0::|28||available|
 afrinic|CD|ipv6|2c0f:60c0::|32|20250627|allocated|F36D8CAA
 afrinic|ZZ|ipv6|2c0f:60c1::|32||available|
 afrinic|ZZ|ipv6|2c0f:60c2::|31||available|
