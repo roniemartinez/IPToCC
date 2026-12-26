@@ -337,7 +337,7 @@ dependencies = [
 
 [[package]]
 name = "iptocc"
-version = "1.4.208"
+version = "1.4.209"
 dependencies = [
  "clap",
  "criterion",
@@ -346,7 +346,7 @@ dependencies = [
 
 [[package]]
 name = "iptocc-py"
-version = "3.4.10"
+version = "3.4.11"
 dependencies = [
  "iptocc",
  "pyo3",
@@ -354,7 +354,7 @@ dependencies = [
 
 [[package]]
 name = "iptocc-wasm"
-version = "1.3.208"
+version = "1.3.209"
 dependencies = [
  "iptocc",
  "js-sys",
