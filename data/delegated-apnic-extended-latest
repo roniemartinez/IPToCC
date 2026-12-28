@@ -25,7 +25,7 @@
 #
 ######################################################################
 #
-2.3|apnic|20261226|192261||20261224|+1000
+2.3|apnic|20261228|192261||20261226|+1000
 apnic|*|asn|*|14970|summary
 apnic|*|ipv4|*|61975|summary
 apnic|*|ipv6|*|115316|summary
@@ -38198,7 +38198,7 @@ apnic|IN|ipv4|141.229.238.0|512|20261223|allocated|A92D1151
 apnic|IN|ipv4|141.229.240.0|512|20261223|assigned|A9141680
 apnic|NP|ipv4|141.229.242.0|512|20261223|allocated|A91BBE11
 apnic|NP|ipv4|141.229.244.0|512|20261223|assigned|A918F161
-apnic||ipv4|141.229.246.0|512||available|
+apnic|PK|ipv4|141.229.246.0|512|20261226|allocated|A91B50F8
 apnic||ipv4|141.229.248.0|2048||available|
 apnic|AU|ipv4|141.243.0.0|65536|20100917|allocated|A9111B00
 apnic|SG|ipv4|142.70.0.0|65536|19900326|allocated|A9157D67
@@ -185958,7 +185958,7 @@ apnic|AU|asn|137227|1|20220222|allocated|A9158A3E
 apnic|AU|asn|137228|1|20171207|allocated|A91368C0
 apnic|CN|asn|137229|1|20171207|allocated|A91EAA53
 apnic|AU|asn|137230|1|20210517|allocated|A9190226
-apnic||asn|137231|1||available|
+apnic|PK|asn|137231|1|20261226|allocated|A91B50F8
 apnic|AU|asn|137232|1|20171208|allocated|A9173CE6
 apnic|PK|asn|137233|1|20220914|allocated|A915B0C9
 apnic|AU|asn|137234|1|20171211|allocated|A9153F9E
