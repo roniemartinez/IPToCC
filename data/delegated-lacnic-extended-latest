@@ -1,7 +1,7 @@
-2.3|lacnic|20261230|98513|19870101|20261229|-0300
+2.3|lacnic|20261231|98531|19870101|20261230|-0300
 lacnic|*|ipv4|*|21171|summary
-lacnic|*|ipv6|*|60616|summary
-lacnic|*|asn|*|16726|summary
+lacnic|*|ipv6|*|60631|summary
+lacnic|*|asn|*|16729|summary
 lacnic|GT|ipv4|2.152.0.0|1024|20260714|allocated|71316
 lacnic|GT|ipv4|2.152.4.0|512|20260714|allocated|71316
 lacnic|DO|ipv4|2.152.6.0|512|20260824|allocated|75934
@@ -4428,7 +4428,7 @@ lacnic|AR|ipv4|128.201.236.0|1024|20170621|allocated|277351
 lacnic|BR|ipv4|128.201.240.0|1024|20170629|allocated|127074
 lacnic|BR|ipv4|128.201.244.0|1024|20170622|allocated|260205
 lacnic|BR|ipv4|128.201.248.0|1024|20170623|allocated|141124
-lacnic|BR|ipv4|128.201.252.0|1024|20170623|allocated|278384
+lacnic|BR|ipv4|128.201.252.0|1024|20170623|allocated|194416
 lacnic|VE|ipv4|129.90.0.0|65536|19870905|assigned|95942
 lacnic|CO|ipv4|130.250.228.0|1024|20230117|allocated|313256
 lacnic|BO|ipv4|131.0.0.0|1024|20140703|assigned|219658
@@ -9453,7 +9453,7 @@ lacnic|BR|ipv4|177.52.224.0|2048|20110426|allocated|134582
 lacnic|BR|ipv4|177.52.232.0|2048|20121025|allocated|126212
 lacnic|BR|ipv4|177.52.240.0|1024|20110428|allocated|191779
 lacnic|BR|ipv4|177.52.244.0|1024|20120703|allocated|354450
-lacnic|BR|ipv4|177.52.248.0|1024|20110428|allocated|135914
+lacnic|BR|ipv4|177.52.248.0|1024|20110428|allocated|379621
 lacnic|BR|ipv4|177.52.252.0|1024|20120704|allocated|126999
 lacnic|BR|ipv4|177.53.0.0|2048|20110505|allocated|314455
 lacnic|BR|ipv4|177.53.8.0|2048|20120711|allocated|314455
@@ -14144,7 +14144,7 @@ lacnic|BR|ipv4|189.14.0.0|16384|20061106|allocated|102261
 lacnic|BR|ipv4|189.14.64.0|4096|20070403|allocated|133706
 lacnic|BR|ipv4|189.14.80.0|4096|20070402|allocated|131170
 lacnic|BR|ipv4|189.14.96.0|4096|20070306|allocated|133208
-lacnic||ipv4|189.14.112.0|1024||reserved|
+lacnic|BR|ipv4|189.14.112.0|1024|20200618|allocated|300726
 lacnic|BR|ipv4|189.14.116.0|1024|20200617|allocated|313953
 lacnic|BR|ipv4|189.14.120.0|1024|20200617|allocated|311812
 lacnic|BR|ipv4|189.14.124.0|1024|20200617|allocated|106447
@@ -20376,7 +20376,7 @@ lacnic|MX|ipv4|201.131.16.0|1024|20040527|assigned|29697
 lacnic|MX|ipv4|201.131.20.0|1024|20120911|allocated|53630
 lacnic|BR|ipv4|201.131.24.0|2048|20140603|allocated|113750
 lacnic|MX|ipv4|201.131.32.0|256|20041015|assigned|27475
-lacnic|MX|ipv4|201.131.33.0|256|20131211|assigned|153790
+lacnic||ipv4|201.131.33.0|256||reserved|
 lacnic|MX|ipv4|201.131.34.0|512|20130906|assigned|94301
 lacnic|MX|ipv4|201.131.36.0|256|20090605|assigned|35574
 lacnic|CR|ipv4|201.131.37.0|256|20140723|assigned|220735
@@ -32219,7 +32219,7 @@ lacnic||ipv6|2801:c4:ad::|48||reserved|
 lacnic||ipv6|2801:c4:ae::|48||reserved|
 lacnic|MX|ipv6|2801:c4:af::|48|20230922|assigned|342652
 lacnic|MX|ipv6|2801:c4:b0::|48|20131113|assigned|172376
-lacnic|MX|ipv6|2801:c4:b1::|48|20131211|assigned|153790
+lacnic||ipv6|2801:c4:b1::|48||reserved|
 lacnic||ipv6|2801:c4:b2::|48||reserved|
 lacnic|MX|ipv6|2801:c4:b3::|48|20140214|assigned|189886
 lacnic|MX|ipv6|2801:c4:b4::|48|20140609|assigned|312598
@@ -42411,7 +42411,12 @@ lacnic||ipv6|2803:7591::|32||reserved|
 lacnic||ipv6|2803:7592::|31||reserved|
 lacnic||ipv6|2803:7594::|30||reserved|
 lacnic||ipv6|2803:7598::|29||reserved|
-lacnic||ipv6|2803:75a0::|27||available
+lacnic|VE|ipv6|2803:75a0::|32|20261230|allocated|377357
+lacnic||ipv6|2803:75a1::|32||reserved|
+lacnic||ipv6|2803:75a2::|31||reserved|
+lacnic||ipv6|2803:75a4::|30||reserved|
+lacnic||ipv6|2803:75a8::|29||reserved|
+lacnic||ipv6|2803:75b0::|28||available
 lacnic|VE|ipv6|2803:75c0::|32|20170515|allocated|276195
 lacnic||ipv6|2803:75c1::|32||reserved|
 lacnic||ipv6|2803:75c2::|31||reserved|
@@ -44025,7 +44030,12 @@ lacnic||ipv6|2803:8d91::|32||reserved|
 lacnic||ipv6|2803:8d92::|31||reserved|
 lacnic||ipv6|2803:8d94::|30||reserved|
 lacnic||ipv6|2803:8d98::|29||reserved|
-lacnic||ipv6|2803:8da0::|27||available
+lacnic|VE|ipv6|2803:8da0::|32|20261230|allocated|376373
+lacnic||ipv6|2803:8da1::|32||reserved|
+lacnic||ipv6|2803:8da2::|31||reserved|
+lacnic||ipv6|2803:8da4::|30||reserved|
+lacnic||ipv6|2803:8da8::|29||reserved|
+lacnic||ipv6|2803:8db0::|28||available
 lacnic|AR|ipv6|2803:8dc0::|32|20170515|allocated|71635
 lacnic||ipv6|2803:8dc1::|32||reserved|
 lacnic||ipv6|2803:8dc2::|31||reserved|
@@ -58839,7 +58849,7 @@ lacnic||ipv6|2804:26ca::|31||available
 lacnic|BR|ipv6|2804:26cc::|32|20150716|allocated|152308
 lacnic||ipv6|2804:26cd::|32||available
 lacnic||ipv6|2804:26ce::|31||available
-lacnic|BR|ipv6|2804:26d0::|32|20150716|allocated|135914
+lacnic||ipv6|2804:26d0::|32||reserved|
 lacnic||ipv6|2804:26d1::|32||available
 lacnic||ipv6|2804:26d2::|31||available
 lacnic|BR|ipv6|2804:26d4::|32|20150717|allocated|240635
@@ -63515,7 +63525,7 @@ lacnic||ipv6|2804:3f5a::|31||available
 lacnic|BR|ipv6|2804:3f5c::|32|20170623|allocated|141124
 lacnic||ipv6|2804:3f5d::|32||available
 lacnic||ipv6|2804:3f5e::|31||available
-lacnic|BR|ipv6|2804:3f60::|32|20170623|allocated|278384
+lacnic||ipv6|2804:3f60::|32||reserved|
 lacnic||ipv6|2804:3f61::|32||available
 lacnic||ipv6|2804:3f62::|31||available
 lacnic|BR|ipv6|2804:3f64::|32|20170623|allocated|226233
@@ -73204,7 +73214,7 @@ lacnic||ipv6|2804:7222::|31||available
 lacnic||ipv6|2804:7224::|32||reserved|
 lacnic||ipv6|2804:7225::|32||available
 lacnic||ipv6|2804:7226::|31||available
-lacnic||ipv6|2804:7228::|32||reserved|
+lacnic|BR|ipv6|2804:7228::|32|20200618|allocated|300726
 lacnic||ipv6|2804:7229::|32||available
 lacnic||ipv6|2804:722a::|31||available
 lacnic|BR|ipv6|2804:722c::|32|20200618|allocated|313490
@@ -81212,7 +81222,12 @@ lacnic||ipv6|2804:9bda::|31||available
 lacnic|BR|ipv6|2804:9bdc::|32|20261229|allocated|339565
 lacnic||ipv6|2804:9bdd::|32||available
 lacnic||ipv6|2804:9bde::|31||available
-lacnic||ipv6|2804:9be0::|27||available
+lacnic|BR|ipv6|2804:9be0::|32|20261230|allocated|382010
+lacnic||ipv6|2804:9be1::|32||available
+lacnic||ipv6|2804:9be2::|31||available
+lacnic||ipv6|2804:9be4::|30||available
+lacnic||ipv6|2804:9be8::|29||available
+lacnic||ipv6|2804:9bf0::|28||available
 lacnic||ipv6|2804:9c00::|22||available
 lacnic||ipv6|2804:a000::|19||available
 lacnic||ipv6|2804:c000::|18||available
@@ -83349,7 +83364,7 @@ lacnic|MX|asn|28445|1|20211210|allocated|327228
 lacnic|MX|asn|28446|1|20221013|allocated|340827
 lacnic|MX|asn|28447|1|20221111|allocated|342587
 lacnic|MX|asn|28448|1|20141029|allocated|222866
-lacnic|MX|asn|28449|1|20131211|allocated|153790
+lacnic||asn|28449|1||reserved|
 lacnic||asn|28450|1||reserved|
 lacnic|MX|asn|28451|1|20221217|allocated|363072
 lacnic|MX|asn|28452|1|20230124|allocated|344482
@@ -85465,7 +85480,7 @@ lacnic|BR|asn|262450|1|20110420|allocated|114486
 lacnic|BR|asn|262451|1|20110420|allocated|117650
 lacnic|BR|asn|262452|1|20110428|allocated|118686
 lacnic|BR|asn|262453|1|20110428|allocated|191779
-lacnic|BR|asn|262454|1|20110428|allocated|135914
+lacnic||asn|262454|1||reserved|
 lacnic|BR|asn|262455|1|20110504|allocated|103190
 lacnic|BR|asn|262456|1|20110505|allocated|351579
 lacnic|BR|asn|262457|1|20110505|allocated|128673
@@ -88894,7 +88909,7 @@ lacnic|AR|asn|265884|1|20171123|allocated|84411
 lacnic|BR|asn|265885|1|20170622|allocated|260205
 lacnic|BR|asn|265886|1|20170623|allocated|131470
 lacnic|BR|asn|265887|1|20170623|allocated|141124
-lacnic|BR|asn|265888|1|20170623|allocated|278384
+lacnic||asn|265888|1||reserved|
 lacnic||asn|265889|1||reserved|
 lacnic|BR|asn|265890|1|20170623|allocated|226233
 lacnic|BR|asn|265891|1|20170623|allocated|355544
@@ -93833,7 +93848,7 @@ lacnic|BR|asn|270832|1|20200617|allocated|313199
 lacnic|BR|asn|270833|1|20200617|allocated|314150
 lacnic|BR|asn|270834|1|20200618|allocated|313817
 lacnic||asn|270835|1||reserved|
-lacnic||asn|270836|1||reserved|
+lacnic|BR|asn|270836|1|20200618|allocated|300726
 lacnic|BR|asn|270837|1|20200618|allocated|313490
 lacnic|BR|asn|270838|1|20200618|allocated|312071
 lacnic|BR|asn|270839|1|20200618|allocated|313735
@@ -98153,7 +98168,9 @@ lacnic|AR|asn|275154|1|20261223|allocated|339491
 lacnic|DO|asn|275155|1|20261223|allocated|379297
 lacnic|DO|asn|275156|1|20261223|allocated|379524
 lacnic|AR|asn|275157|1|20261228|allocated|369068
-lacnic||asn|275158|135||available
+lacnic|VE|asn|275158|1|20261230|allocated|377357
+lacnic|VE|asn|275159|1|20261230|allocated|376373
+lacnic||asn|275160|133||available
 lacnic|BR|asn|275293|1|20260902|allocated|262534
 lacnic|BR|asn|275294|1|20260902|allocated|377277
 lacnic|BR|asn|275295|1|20260902|allocated|376774
@@ -98230,7 +98247,8 @@ lacnic|BR|asn|275365|1|20261229|allocated|382183
 lacnic|BR|asn|275366|1|20261229|allocated|380697
 lacnic|BR|asn|275367|1|20261229|allocated|355356
 lacnic|BR|asn|275368|1|20261229|allocated|339565
-lacnic||asn|275369|180||available
+lacnic|BR|asn|275369|1|20261230|allocated|382010
+lacnic||asn|275370|179||available
 lacnic|MX|asn|275549|1|20261016|allocated|379288
 lacnic|MX|asn|275550|1|20261023|allocated|378756
 lacnic||asn|275551|1||available
